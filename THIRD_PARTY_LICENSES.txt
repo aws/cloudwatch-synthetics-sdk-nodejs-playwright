@@ -1,5 +1,4 @@
 ** playwright; version 1.57.0 -- https://github.com/microsoft/playwright/tree/release-1.57
-** @playwright/test; version 1.57.0 -- https://github.com/microsoft/playwright/tree/release-1.57
                                  Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
