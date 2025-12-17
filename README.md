@@ -40,7 +40,7 @@ const runCanary = async () => {
 
 ## TypeScript Support
 
-This package provides complete TypeScript type definitions for the AWS CloudWatch Synthetics Node.js runtime, enabling full IntelliSense support and type checking in your canary scripts.
+This package provides complete TypeScript type definitions for the AWS CloudWatch Synthetics Node.js Playwright runtime, enabling full IntelliSense support and type checking in your canary scripts.
 
 ## Security
 

@@ -27,7 +27,7 @@
     "runtime",
     "playwright"
   ],
-  "devDependencies": {
+  "dependencies": {
     "playwright": "1.57.0"
   },
   "author": "Amazon Web Services",
