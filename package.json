@@ -1,0 +1,18 @@
+{
+  "name": "aws-cloudwatch-synthetics-sdk-nodejs-playwright",
+  "version": "6.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Amazon Web Services"
+  },
+  "devDependencies": {
+    "tsd": "^0.25.0",
+    "typescript": "^4.4.4",
+    "playwright": "1.57.0",
+    "@types/node": "^20.10.0"
+  },
+  "engines": {
+    "node": ">= 18.x"
+  }
+}
