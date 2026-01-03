@@ -1,6 +1,6 @@
-# AWS CloudWatch Synthetics Type Support for Node.js Playwright Runtime
+# Type Support for Amazon CloudWatch Synthetics Node.js Playwright Runtime
 
-TypeScript type definitions for AWS CloudWatch Synthetics `syn-nodejs-playwright-*` runtime.
+TypeScript type definitions for Amazon CloudWatch Synthetics `syn-nodejs-playwright-*` runtime.
 
 ## Installation
 
@@ -40,7 +40,7 @@ const runCanary = async () => {
 
 ## TypeScript Support
 
-This package provides complete TypeScript type definitions for the AWS CloudWatch Synthetics Node.js Playwright runtime, enabling full IntelliSense support and type checking in your canary scripts.
+This package provides complete TypeScript type definitions for the Amazon CloudWatch Synthetics Node.js Playwright runtime, enabling full IntelliSense support and type checking in your canary scripts.
 
 ## Security
 
