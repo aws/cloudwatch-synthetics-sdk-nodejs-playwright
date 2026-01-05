@@ -1,7 +1,7 @@
 {
   "name": "@aws/synthetics-playwright",
-  "version": "6.0.0",
-  "description": "AWS CloudWatch Synthetics Type Support for syn-nodejs-playwright-* runtime",
+  "version": "5.1.0",
+  "description": "Amazon CloudWatch Synthetics Type Support for syn-nodejs-playwright-* runtime",
   "main": "lib/index.d.ts",
   "types": "lib/index.d.ts",
   "files": [
@@ -18,7 +18,7 @@
   "engines": {
     "node": ">= 18.x"
   },
-  "repository": "https://github.com/aws/aws-cloudwatch-synthetics-sdk-nodejs-playwright",
+  "repository": "https://github.com/aws/cloudwatch-synthetics-sdk-nodejs-playwright",
   "keywords": [
     "amazon",
     "aws",
