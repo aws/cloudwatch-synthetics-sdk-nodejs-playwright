@@ -1,4 +1,7 @@
 # Changelog
 
+## 6.0
+* feature: TypeScript type definitions for Amazon CloudWatch Synthetics runtime version `syn-nodejs-playwright-6.0`
+
 ## 5.1.0
 * feature: Initial TypeScript type definitions for Amazon CloudWatch Synthetics runtime version `syn-nodejs-playwright-5.1`

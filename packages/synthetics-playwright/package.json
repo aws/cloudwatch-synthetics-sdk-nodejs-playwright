@@ -1,6 +1,6 @@
 {
   "name": "@aws/synthetics-playwright",
-  "version": "5.1.0",
+  "version": "6.0",
   "description": "Amazon CloudWatch Synthetics Type Support for syn-nodejs-playwright-* runtime",
   "main": "lib/index.d.ts",
   "types": "lib/index.d.ts",
@@ -28,7 +28,7 @@
     "playwright"
   ],
   "dependencies": {
-    "playwright": "1.57.0"
+    "playwright": "1.58.2"
   },
   "author": "Amazon Web Services",
   "license": "Apache-2.0"
