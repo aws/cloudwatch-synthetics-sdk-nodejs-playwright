@@ -1,6 +1,6 @@
 {
   "name": "cloudwatch-synthetics-sdk-nodejs-playwright",
-  "version": "6.0.0",
+  "version": "6.1.0",
   "private": true,
   "license": "Apache-2.0",
   "author": {
@@ -9,7 +9,7 @@
   "devDependencies": {
     "tsd": "^0.25.0",
     "typescript": "^5.4.5",
-    "playwright": "1.58.2",
+    "playwright": "1.59.1",
     "@types/node": "^20.10.0"
   },
   "engines": {
